@@ -6,6 +6,8 @@
 
 ## Administration
 
+* [How can I add users and provide them with access to an experiment?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-How-can-I-add-users-and-provide-them-with-access-to-an-experiment%3F)
+
 ## Interface
 
 ## Exports
