@@ -1,0 +1,3 @@
+Analysis is a conversation between you and the data. From a statistics best-practice point of view, the ideal is to commit to a design before running any tests. However, that is rarely realistic, especially with discovery-oriented studies.
+
+If your experiment design changes due to typos, staining issues, revealing a blind variable, or anything else, please contact us at [support@astrolabediagnostics.com](mailto:support@astrolabediagnostics.com). We will rewind the experiment back to the setup stage, where you can make changes and then analyze again.
