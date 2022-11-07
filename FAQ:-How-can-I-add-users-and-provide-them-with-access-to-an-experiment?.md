@@ -1,0 +1,3 @@
+From an admin account, you can add users by clicking on the Menu at the top right, then clicking on "Manage Users". In order to add users to an experiment, go to that experiment, click on the "Users" tab, choose the relevant user in the dropdown menu, and click "Give Access".
+
+Please refer to the [Administrator Tools video tutorial](https://www.youtube.com/watch?v=IFc1W9WijcM) for more information.
