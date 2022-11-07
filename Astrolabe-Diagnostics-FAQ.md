@@ -16,6 +16,10 @@
 
 ## Exports
 
+* [How can I import the gated FCS files into FlowJo®?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-How-can-I-import-the-gated-FCS-files-into-FlowJo%C2%AE%3F)
+* [In the gated FCS files export, are the files gated based on "Assignment" or "Profiling"?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-In-the-gated-FCS-files-export,-are-the-files-gated-based-on-%22Assignment%22-or-%22Profiling%22%3F)
+* [What is the Astrolabe reportables (analytes) export?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-What-is-the-Astrolabe-reportables-(analytes)-export%3F)
+
 ## Quality Control
 
 ## Cell Subset Labeling
