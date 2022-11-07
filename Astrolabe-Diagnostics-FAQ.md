@@ -24,6 +24,13 @@
 
 ## Cell Subset Labeling
 
+* [How can I visualize the biaxial plots for Astrolabe's cell subset labeling?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-How-can-I-visualize-the-biaxial-plots-for-Astrolabe's-cell-subset-labeling%3F)
+* [How do you know which channels to use for labeling?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-How-do-you-know-which-channels-to-use-for-labeling%3F)
+* [Should I customize the "Assignment" level labeling hierarchy?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-Should-I-customize-the-%22Assignment%22-level-labeling-hierarchy%3F)
+* [What are "Root_unassigned" and "CM-_unassigned"?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-What-are-%22Root_unassigned%22-and-%22CM-_unassigned%22%3F)
+* [What are the different "Cell Subset Levels"? (Assignment, Compartment, and Profiling?)](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-What-are-the-different-%22Cell-Subset-Levels%22%3F-(Assignment,-Compartment,-and-Profiling%3F))
+* [When should I use each one of the cell subset levels?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-When-should-I-use-each-one-of-the-cell-subset-levels%3F)
+
 ## Data Science
 
 * [Do you ever subsample sample data?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-Do-you-ever-subsample-sample-data%3F)
