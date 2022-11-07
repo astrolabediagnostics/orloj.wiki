@@ -26,6 +26,6 @@
 
 ## Differential Expression Analysis
 
-* [Setup](https://youtu.be/TwnXCaQdVSw)
+* [Experiment Setup](https://youtu.be/TwnXCaQdVSw)
 * [Results](https://youtu.be/elySZiNO_QU)
 * ["Reports" Export](https://youtu.be/kMg-kEP1nLA)
