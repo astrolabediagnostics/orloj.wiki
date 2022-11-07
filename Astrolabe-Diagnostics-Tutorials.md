@@ -9,7 +9,7 @@
 * [Experiment Settings](https://youtu.be/7bdMSho4SqQ)
 * [Using Templates to Set Up Your Experiment](https://youtu.be/IH7IhIGmqsI)
 * [Conditional Analysis using NA Values](https://youtu.be/zrzj_14yWdY)
-* [Debarcoding](https://youtu.be/KmqOBZpqb34)
+* [Debarcoding Module](https://youtu.be/KmqOBZpqb34)
 
 ## Walkthroughs
 
