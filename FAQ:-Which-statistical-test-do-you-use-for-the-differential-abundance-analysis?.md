@@ -1,0 +1,1 @@
+The differential abundance analysis relies on the [edgeR package](https://bioconductor.org/packages/release/bioc/html/edgeR.html) (Robinson et al., Bioinformatics, 2010; McCarthy et al., Nucleic Acids Res, 2012).
