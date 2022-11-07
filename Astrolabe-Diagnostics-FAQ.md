@@ -25,3 +25,10 @@
 ## Cell Subset Labeling
 
 ## Data Science
+
+# [Do you ever subsample sample data?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-Do-you-ever-subsample-sample-data%3F)
+# [For "Scale by Subset", how are the scaled values calculated?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-For-%22Scale-by-Subset%22,-how-are-the-scaled-values-calculated%3F)
+# [How do you handle batch effects?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-How-do-you-handle-batch-effects%3F)
+# [What is the minimum number of cells in a cluster?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-What-is-the-minimum-number-of-cells-in-a-cluster%3F)
+# [Which distance metric do you use for the hierarchical clustering?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-Which-distance-metric-do-you-use-for-the-hierarchical-clustering%3F)
+# [Which statistical test do you use for the differential abundance analysis?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-Which-statistical-test-do-you-use-for-the-differential-abundance-analysis%3F)
