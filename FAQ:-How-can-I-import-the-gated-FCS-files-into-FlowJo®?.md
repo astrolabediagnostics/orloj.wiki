@@ -1,0 +1,1 @@
+Check out the [AstrolabeImport plugin](https://www.flowjo.com/exchange/#/plugin/profile?id=32) on FlowJo® Exchange. It allows import of Astrolabe gated FCS files to FlowJo® with just a few mouse clicks. Many thanks to Josef Spidlen and the FlowJo® team for their development efforts!
