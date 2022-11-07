@@ -10,6 +10,10 @@
 
 ## Interface
 
+* [Can I import sample features from an Excel spreadsheet?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-Can-I-import-sample-features-from-an-Excel-spreadsheet%3F)
+* [How can I reset my password or get a new password?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-How-can-I-reset-my-password-or-get-a-new-password%3F)
+* [I would like to update my experiment setup. How can I change it and re-analyze?](https://github.com/astrolabediagnostics/orloj/wiki/FAQ:-I-would-like-to-update-my-experiment-setup.-How-can-I-change-it-and-re-analyze%3F)
+
 ## Exports
 
 ## Quality Control
